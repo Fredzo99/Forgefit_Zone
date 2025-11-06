@@ -2,6 +2,7 @@ import { Button } from "@/components/ui/button"
 import { ArrowRight, Play } from "lucide-react"
 import Image from "next/image"
 import Link from "next/link"
+import { AnimatedCounter } from "@/components/animated-counter"
 
 export function HeroSection() {
   return (
@@ -14,10 +15,9 @@ export function HeroSection() {
 
       <div className="container mx-auto px-4 relative z-10">
         <div className="max-w-2xl space-y-8">
-          <h1 className="font-[family-name:var(--font-orbitron)] text-5xl md:text-7xl lg:text-8xl font-bold text-balance leading-tight">
-            <span className="text-primary">Master the Mind.</span>
-            <br />
-            <span className="text-foreground">Command the Body.</span>
+          <h1 className="font-[family-name:var(--font-orbitron)] text-4xl md:text-6xl lg:text-7xl font-bold text-balance leading-tight">
+            <span className="text-primary">A Forging Zone</span>
+            <span className="text-foreground"> - For Absolute Fitness</span>
           </h1>
 
           {/* Subtext */}
@@ -49,25 +49,20 @@ export function HeroSection() {
             </Link>
           </div>
 
-          {/* Stats */}
-          <div className="grid grid-cols-3 gap-8 pt-12 max-w-xl">
-            <div className="space-y-2">
-              <div className="font-[family-name:var(--font-orbitron)] text-3xl md:text-4xl font-bold text-primary">
-                10K+
+          <div className="flex justify-center pt-12">
+            <div className="grid grid-cols-3 gap-8 md:gap-12 max-w-3xl">
+              <div className="space-y-2 text-center">
+                <AnimatedCounter end={10000} suffix="+" />
+                <div className="text-sm text-foreground">Active Members</div>
               </div>
-              <div className="text-sm text-foreground">Active Members</div>
-            </div>
-            <div className="space-y-2">
-              <div className="font-[family-name:var(--font-orbitron)] text-3xl md:text-4xl font-bold text-primary">
-                500+
+              <div className="space-y-2 text-center">
+                <AnimatedCounter end={500} suffix="+" />
+                <div className="text-sm text-foreground">Partner Gyms</div>
               </div>
-              <div className="text-sm text-foreground">Partner Gyms</div>
-            </div>
-            <div className="space-y-2">
-              <div className="font-[family-name:var(--font-orbitron)] text-3xl md:text-4xl font-bold text-primary">
-                200+
+              <div className="space-y-2 text-center">
+                <AnimatedCounter end={200} suffix="+" />
+                <div className="text-sm text-foreground">Expert Coaches</div>
               </div>
-              <div className="text-sm text-foreground">Expert Coaches</div>
             </div>
           </div>
         </div>
